@@ -26,15 +26,15 @@ policy/
 
 | 앱 | 폴더 | 주소 | 원본 |
 |---|---|---|---|
-| RUNCATCH (마라톤 접수 준비) | `runcatch/` | https://greming1-cyber.github.io/policy/runcatch/ | runCatch 저장소 `html/` — `tools/publish-pages.sh`가 허용 목록만 복사 |
+| 런캐치 (마라톤 접수 준비) | `runcatch/` | https://greming1-cyber.github.io/policy/runcatch/ | runCatch 저장소 `html/` — `tools/publish-pages.sh`가 허용 목록만 복사 |
 | poom (시험관 투약·일정) | — | https://greming1-cyber.github.io/poom-policy/ | 기존 `poom-policy` 저장소 그대로 (여기로 옮기지 않음 — 앱·스토어에 이미 등록된 주소) |
 
 ## 문서를 고칠 때
 
 - **원본은 각 앱 저장소에 있습니다.** 여기서 직접 고치지 말고 앱 저장소에서 고친 뒤 게시 스크립트로 다시 올립니다
-  (RUNCATCH: 앱 저장소에서 `sh tools/publish-pages.sh --dry-run` → `sh tools/publish-pages.sh`)
+  (런캐치: 앱 저장소에서 `sh tools/publish-pages.sh --dry-run` → `sh tools/publish-pages.sh`)
 - 앱 안의 문구와 이 문서가 같아야 합니다. 시행일도 함께 바꿉니다
-- `[확인 필요: …]` 자리가 남은 문서는 올리지 않습니다 (RUNCATCH 스크립트가 멈춥니다)
+- `[확인 필요: …]` 자리가 남은 문서는 올리지 않습니다 (런캐치 스크립트가 멈춥니다)
 
 ## 앱 추가 절차
 
